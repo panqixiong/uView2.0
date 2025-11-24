@@ -51,7 +51,7 @@
 			/>
 			<view
 			    class="u-search__content__icon u-search__content__close"
-			    v-if="keyword && clearabled && focused"
+			    v-show="keyword && clearabled && focused"
 			    @tap="clear"
 			>
 				<u-icon

@@ -55,7 +55,7 @@
 			</view>
 			<view
 				class="u-input__content__clear"
-				v-if="isShowClear"
+				v-show="isShowClear"
 				@tap="onClear"
 			>
 				<u-icon
